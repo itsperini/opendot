@@ -1,0 +1,25 @@
+---
+title: Changelog
+description: Product updates shipped to OpenDot.
+---
+
+<Update label="May 25, 2026" tags={["platform", "firmware"]}>
+
+## New features
+
+- **Realtime speech-to-speech in the browser.** You can now run live voice sessions directly from Browser Test using OpenAI Realtime over a native WebRTC path — no sandwich pipeline required. Pick the speech-to-speech architecture in [Configuration](/configuration), then open [Browser Test](/browser-test) to try it out.
+- **Agent identity pipeline controls.** Each agent identity now carries its own voice runtime configuration, with separate settings for the modular sandwich pipeline and the realtime speech-to-speech path. Switch the active identity in [Agent Studio](/agent-studio) and tune both architectures in [Configuration](/configuration).
+- **Device and browser authentication.** Sign-up and login are live, and Dot devices now authenticate against your account before claiming a runtime. See [Authentication](/authentication) and [Login and signup](/login-signup).
+
+## Updates
+
+- **Realtime test panel in the console.** Browser Test exposes a dedicated realtime panel so you can inspect live voice turns while a speech-to-speech session is running. See [Browser Test](/browser-test).
+- **Bundled OpenDot Wi-Fi portal.** Dot device firmware now ships with the OpenDot Wi-Fi portal vendored in, so first-time provisioning works out of the box without an extra download. See [Device, firmware, and hardware](/device-firmware-hardware).
+- **More reliable device voice runtime.** Background improvements to the on-device voice runtime reduce dropped turns and stabilize long sessions.
+
+## Bug fixes
+
+- **Stabilized device realtime bridge.** Fixed audio bridging issues that could interrupt realtime sessions when a Dot device handed off audio to the runtime.
+- **Credentials redacted from release artifacts.** Release tooling now strips credentials from generated artifacts and logs.
+
+</Update>
